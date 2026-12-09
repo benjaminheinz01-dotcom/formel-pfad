@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formel-Pfad – Excel lernen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hintergrund: Tabellen-Raster + langsam treibende Farbflächen (liegt hinter allem) -->
+  <div class="hintergrund" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+    <div class="raster"></div>
+  </div>
+
+  <!-- Die ganze App wird per JavaScript in dieses eine Element gezeichnet -->
+  <div id="app"></div>
+
+  <!-- Reihenfolge wichtig: erst die Engine, dann der Inhalt, dann die Oberfläche -->
+  <script src="engine.js"></script>
+  <script src="lektionen-alltag.js"></script>
+  <script src="lektionen-medizin.js"></script>
+  <script src="lektionen-business.js"></script>
+  <script src="lektionen-berichte.js"></script>
+  <script src="lektionen.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Nicht ins Repo:
+# - gebaute Einzeldatei für den claude.ai-Link (entsteht mit link-bauen.sh)
+formel-pfad-link.html
+# - Mac-Systemdateien
+.DS_Store

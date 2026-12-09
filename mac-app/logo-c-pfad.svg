@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Variante C: Zellen bilden eine Treppe (der „Pfad“), oben ein Stern als Ziel -->
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="z" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="stern" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".28" r=".55">
+      <stop offset="0" stop-color="rgba(45,212,191,.45)"/><stop offset="1" stop-color="rgba(45,212,191,0)"/>
+    </radialGradient>
+    <clipPath id="form"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#hg)"/>
+  <g clip-path="url(#form)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#glow)"/>
+    <g stroke="rgba(255,255,255,.06)" stroke-width="4">
+      <path d="M100 271h824M100 442h824M100 613h824M100 784h824M271 100v824M442 100v824M613 100v824M784 100v824"/>
+    </g>
+  </g>
+  <!-- Treppe aus Zellen -->
+  <g fill="url(#z)" stroke="#bbf7d0" stroke-width="6">
+    <rect x="200" y="640" width="150" height="150" rx="30" opacity=".55"/>
+    <rect x="370" y="520" width="150" height="150" rx="30" opacity=".75"/>
+    <rect x="540" y="400" width="150" height="150" rx="30"/>
+  </g>
+  <!-- Stern -->
+  <path transform="translate(770 300) scale(1.15)" fill="url(#stern)" stroke="#fff7ed" stroke-width="6" stroke-linejoin="round"
+        d="M0 -95 L27 -32 L95 -27 L43 17 L59 85 L0 49 L-59 85 L-43 17 L-95 -27 L-27 -32 Z"/>
+  <!-- gestrichelter Weg -->
+  <path d="M275 640 Q300 560 370 595 M445 520 Q470 440 540 475 M615 400 Q640 330 700 330"
+        stroke="rgba(255,255,255,.55)" stroke-width="10" stroke-dasharray="4 22" stroke-linecap="round" fill="none"/>
+</svg>

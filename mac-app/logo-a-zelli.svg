@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Variante A: Maskottchen Zelli winkt – auf kräftigem Farbverlauf, mit Funkeln -->
+  <defs>
+    <linearGradient id="grund" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/><stop offset=".5" stop-color="#fde68a"/><stop offset="1" stop-color="#fdba74"/>
+    </linearGradient>
+    <linearGradient id="koerper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+    <radialGradient id="licht" cx=".3" cy=".25" r=".8">
+      <stop offset="0" stop-color="rgba(255,255,255,.6)"/><stop offset=".7" stop-color="rgba(255,255,255,0)"/>
+    </radialGradient>
+    <clipPath id="form"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#grund)"/>
+  <g clip-path="url(#form)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#licht)"/>
+    <g stroke="rgba(180,83,9,.10)" stroke-width="4">
+      <path d="M100 271h824M100 442h824M100 613h824M100 784h824M271 100v824M442 100v824M613 100v824M784 100v824"/>
+    </g>
+  </g>
+  <!-- Funkeln -->
+  <g fill="#fff">
+    <path transform="translate(770 250)" d="M0 -40 Q6 -6 40 0 Q6 6 0 40 Q-6 6 -40 0 Q-6 -6 0 -40Z"/>
+    <path transform="translate(240 300) scale(.6)" d="M0 -40 Q6 -6 40 0 Q6 6 0 40 Q-6 6 -40 0 Q-6 -6 0 -40Z"/>
+  </g>
+  <!-- Zelli, etwas größer und winkend -->
+  <g transform="translate(200 210) scale(5.2)">
+    <ellipse cx="60" cy="117" rx="38" ry="6" fill="rgba(120,53,15,.18)"/>
+    <g stroke="#15803d" stroke-width="8" fill="none" stroke-linecap="round">
+      <path d="M20 72 q-12 2 -11 16"/><path d="M100 62 q16 -8 13 -30"/>
+    </g>
+    <rect x="18" y="16" width="84" height="88" rx="26" fill="url(#koerper)" stroke="#15803d" stroke-width="3"/>
+    <path d="M46 20v80M74 20v80M22 44h76M22 76h76" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
+    <circle cx="46" cy="52" r="12" fill="white"/><circle cx="74" cy="52" r="12" fill="white"/>
+    <circle cx="48" cy="54" r="6" fill="#1c1f26"/><circle cx="76" cy="54" r="6" fill="#1c1f26"/>
+    <circle cx="50" cy="51" r="2.2" fill="white"/><circle cx="78" cy="51" r="2.2" fill="white"/>
+    <circle cx="33" cy="70" r="5" fill="#fb7185" opacity=".7"/><circle cx="87" cy="70" r="5" fill="#fb7185" opacity=".7"/>
+    <path d="M47 70 q13 16 26 0 z" fill="#1c1f26"/><path d="M53 76 q7 5 14 0" fill="#f87171"/>
+  </g>
+</svg>
