@@ -39,3 +39,6 @@ dann http://localhost:8000.
 ## Entstehung
 Gebaut von Benjamin Heinz zusammen mit Claude Code (Anthropic), Dezember 2026 –
 als Lernprojekt, um Programmieren mit KI-Werkzeugen zu lernen.
+
+## Lizenz
+Alle Rechte vorbehalten – der Code ist zum Anschauen öffentlich, aber nicht zur Weiterverwendung freigegeben. Details in [LICENSE](LICENSE).
